@@ -4,13 +4,8 @@ import {
   Plus,
   Package,
   DollarSign,
-  Tag,
-  BookOpen,
-  Users,
   LogOut,
   Menu,
-  Wrench,
-  Store,
   BookMarked,
 } from 'lucide-react';
 import * as React from 'react';
@@ -55,16 +50,6 @@ const navSections: NavSection[] = [
     section: 'Resources',
     links: [
       { to: '/guide', label: 'Guide', icon: BookMarked },
-    ],
-  },
-  {
-    section: 'Settings',
-    links: [
-      { to: '/settings/pricing', label: 'Pricing', icon: Tag },
-      { to: '/settings/catalog', label: 'Catalog', icon: BookOpen },
-      { to: '/settings/team', label: 'Team', icon: Users },
-      { to: '/settings/installers', label: 'Installers', icon: Wrench },
-      { to: '/settings/vendors', label: 'Vendors', icon: Store },
     ],
   },
 ];
